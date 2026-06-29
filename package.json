@@ -1,0 +1,19 @@
+{
+  "name": "api-rate-limit-retry-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API rate limit and retry documentation quality.",
+  "type": "module",
+  "bin": { "api-rate-limit-retry-doctor": "bin/api-rate-limit-retry-doctor.js" },
+  "scripts": {
+    "check": "node --test && node bin/api-rate-limit-retry-doctor.js examples/good.md --min-score 90 && node bin/api-rate-limit-retry-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["api", "rate-limit", "retry", "headers", "developer-experience", "documentation", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/api-rate-limit-retry-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/api-rate-limit-retry-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-rate-limit-retry-doctor#readme"
+}
